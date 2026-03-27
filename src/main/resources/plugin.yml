@@ -1,0 +1,12 @@
+name: EconomySystem
+version: 1.0
+main: com.francisgray.EconomySystem
+api-version: 1.21
+permissions:
+  economy.admin:
+    description: 管理员权限
+    default: op
+commands:
+  shop:
+    description: 打开经济系统面板
+    usage: /shop
