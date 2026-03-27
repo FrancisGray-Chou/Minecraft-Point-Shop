@@ -1,4 +1,4 @@
-# conomySystem - 硬核金融与生存经济系统
+# EconomySystem - 硬核金融与生存经济系统
 
 **EconomySystem** 彻底颠覆了 Minecraft 传统的“静态买卖”商店。它引入了真实的宏观经济学模型、信用借贷、房产税收以及动态物价系统，为服务器提供经济功能
 
