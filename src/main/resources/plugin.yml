@@ -9,4 +9,7 @@ permissions:
 commands:
   shop:
     description: 打开经济系统面板
-    usage: /shop
+    usage: /shop [history|bank|add <价格>|manager|nextday|reset|reload]
+  land:
+    description: 管理当前区块的领地
+    usage: /land <claim|info|unclaim>
